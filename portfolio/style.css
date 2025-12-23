@@ -1,0 +1,58 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+.hero-section {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+    padding-top: 80px;
+}
+
+.hero-avatar {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+footer {
+    font-size: 1rem;
+}
+
+@media (max-width: 767px) {
+    .hero-section {
+        padding-top: 100px;
+        min-height: 60vh;
+    }
+    .hero-avatar {
+        width: 100px;
+        height: 100px;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h3 {
+        font-size: 1.2rem;
+    }
+}
